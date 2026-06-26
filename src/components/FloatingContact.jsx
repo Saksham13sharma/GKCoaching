@@ -2,7 +2,7 @@ import { FaWhatsapp, FaPhoneAlt } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 const FloatingContact = () => {
-  const phone = "+919917758306"; // Apna Number
+  const phone = "919917758306"; // Apna Number
 
   const whatsappMessage = encodeURIComponent(
     "Hello Sir, I want to know about admission in GK Coaching."

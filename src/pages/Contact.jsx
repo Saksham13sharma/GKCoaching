@@ -41,7 +41,7 @@ const Contact = () => {
   return;
 }
 toast.success("Opening WhatsApp...");
-        const whatsappNumber = "+91cd9917758306"; // <-- Apna number
+        const whatsappNumber = "+919917758306"; // <-- Apna number
 
         const text = `
 🎓 *New Admission Enquiry*
